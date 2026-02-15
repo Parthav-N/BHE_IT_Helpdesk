@@ -41,48 +41,17 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBC1rZU26FmFAW1ykeT5TdkKCmW5oY34qw',
-    appId: '1:956853127419:web:e2ca142ced271c7d40085e',
-    messagingSenderId: '956853127419',
-    projectId: 'bhe-it-support-app',
-    authDomain: 'bhe-it-support-app.firebaseapp.com',
-    storageBucket: 'bhe-it-support-app.firebasestorage.app',
-    measurementId: 'G-9XHMY64C79',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDUq3P_Myi_HggTjLTW0TjX0g-jgcZgjng',
-    appId: '1:956853127419:android:6b31f50c7926513640085e',
-    messagingSenderId: '956853127419',
-    projectId: 'bhe-it-support-app',
-    storageBucket: 'bhe-it-support-app.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDd7QO05pkS2LNA5rTSWk5KaPSwiIutXT8',
-    appId: '1:956853127419:ios:ea890f5f6c3930e940085e',
-    messagingSenderId: '956853127419',
-    projectId: 'bhe-it-support-app',
-    storageBucket: 'bhe-it-support-app.firebasestorage.app',
-    iosBundleId: 'com.example.bheItSupportApp',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyDd7QO05pkS2LNA5rTSWk5KaPSwiIutXT8',
-    appId: '1:956853127419:ios:ea890f5f6c3930e940085e',
-    messagingSenderId: '956853127419',
-    projectId: 'bhe-it-support-app',
-    storageBucket: 'bhe-it-support-app.firebasestorage.app',
-    iosBundleId: 'com.example.bheItSupportApp',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyBC1rZU26FmFAW1ykeT5TdkKCmW5oY34qw',
-    appId: '1:956853127419:web:37c8c5aaa6e3936a40085e',
-    messagingSenderId: '956853127419',
-    projectId: 'bhe-it-support-app',
-    authDomain: 'bhe-it-support-app.firebaseapp.com',
-    storageBucket: 'bhe-it-support-app.firebasestorage.app',
-    measurementId: 'G-89KD8NKXPT',
   );
 }
