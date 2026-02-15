@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "956853127419",
+    "project_id": "bhe-it-support-app",
+    "storage_bucket": "bhe-it-support-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956853127419:android:6b31f50c7926513640085e",
+        "android_client_info": {
+          "package_name": "com.example.bhe_it_support_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUq3P_Myi_HggTjLTW0TjX0g-jgcZgjng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
